@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Godfrey Emmanuel Mria | African Artist</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0e0e0e;
+color:white;
+overflow-x:hidden;
+    background-image: url('e.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* ANIMATED BACKGROUND IMAGES */
+.animated-bg {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  z-index:-2; /* behind stars and content */
+}
+
+.bg-slide {
+  position:absolute;
+  width:100%;
+  height:100%;
+  background-size:cover;
+  background-position:center;
+  opacity:0;
+  animation:fadeSlide 15s infinite;
+}
+
+.bg-slide:nth-child(1) { background-image:url('https://share.google/HXTQMhl7dJRjVjY5v'); animation-delay:0s; }
+.bg-slide:nth-child(2) { background-image:url('https://share.google/HXTQMhl7dJRjVjY5v'); animation-delay:5s; }
+.bg-slide:nth-child(3) { background-image:url('https://share.google/HXTQMhl7dJRjVjY5v'); animation-delay:10s; }
+
+@keyframes fadeSlide {
+  0% {opacity:0;}
+  10% {opacity:1;}
+  30% {opacity:1;}
+  40% {opacity:0;}
+  100% {opacity:0;}
+}
+
+/* STAR BACKGROUND */
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+background:transparent;
+z-index:-1;
+}
+
+.star{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+animation:moveStar 10s linear infinite;
+}
+
+@keyframes moveStar{
+0%{transform:translateY(0);}
+100%{transform:translateY(100vh);}
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:center;
+padding:20px;
+background:black;
+}
+
+nav h2{
+color:#f4b400;
+font-size:26px;
+animation:flame 2s infinite alternate;
+}
+
+/* FLAME EFFECT */
+
+@keyframes flame{
+0%{text-shadow:0 0 5px orange;}
+100%{text-shadow:0 0 20px red;}
+}
+
+/* PROFILE */
+
+.profile{
+text-align:center;
+padding:60px 20px;
+}
+
+.profile img{
+width:130px;
+height:130px;
+border-radius:50%;
+border:3px solid #f4b400;
+}
+
+.profile h1{
+margin-top:15px;
+color:#f4b400;
+}
+
+/* BIO */
+
+.bio{
+margin-top:10px;
+max-width:600px;
+margin:auto;
+line-height:1.6;
+}
+
+/* SOCIAL */
+
+.social{
+margin-top:20px;
+}
+
+.social a{
+display:inline-block;
+padding:10px 18px;
+margin:5px;
+background:#f4b400;
+color:black;
+border-radius:20px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.social a:hover{
+background:white;
+}
+
+/* ROTATING PHOTO SLIDER */
+
+.slider{
+width:80%;
+margin:50px auto;
+overflow:hidden;
+border-radius:10px;
+}
+
+.slides{
+display:flex;
+width:400%;
+animation:slide 12s infinite;
+}
+
+.slides img{
+width:100%;
+}
+
+@keyframes slide{
+0%{margin-left:0;}
+25%{margin-left:0;}
+30%{margin-left:-100%;}
+55%{margin-left:-100%;}
+60%{margin-left:-200%;}
+85%{margin-left:-200%;}
+90%{margin-left:-300%;}
+100%{margin-left:-300%;}
+}
+
+/* SECTION */
+
+.section{
+padding:50px 10%;
+text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ANIMATED BACKGROUND -->
+<div class="animated-bg">
+  <div class="bg-slide"></div>
+  <div class="bg-slide"></div>
+  <div class="bg-slide"></div>
+</div>
+
+<!-- STARS -->
+<div class="stars">
+<div class="star" style="left:10%;animation-delay:1s;"></div>
+<div class="star" style="left:30%;animation-delay:3s;"></div>
+<div class="star" style="left:50%;animation-delay:2s;"></div>
+<div class="star" style="left:70%;animation-delay:4s;"></div>
+<div class="star" style="left:90%;animation-delay:5s;"></div>
+</div>
+
+<nav>
+<h2>Art_zone.gx</h2>
+</nav>
+
+<section class="profile">
+
+<img src="ds.png" alt="Godfrey Emmanuel Mria">
+
+<h1>Godfrey Emmanuel Mria</h1>
+
+<p class="bio">
+<b>
+ *African Artist<br>  
+ Promoting African culture through art <br> 
+ Creativity • Music • Culture  <br>
+
+"Art is the voice of Africa." </b> 
+<p>
+ <h2>click this link to contanct with me</h2>
+</p>
+</p>
+
+<div class="social">
+
+<a href="https://www.instagram.com/art_zone.gx/" target="_blank">Instagram</a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=gxkyluckmria@gmail.com&su=Salamu&body=Habari%20Nzuri">Email</a>
+<a href="https://wa.me/255696235750">WhatsApp</a>
+
+</div>
+
+</section>
+
+
+<!-- PHOTO ROTATION -->
+
+
+
+<section class="section">
+
+<h2>Who Am I?</h2>
+
+<p><b><h2>
+
+My name is Godfrey Emmanuel Mria, a young African creative with a strong passion for art, culture, and innovation.  
+I am deeply inspired by African traditions and stories.  
+
+Through art I aim to express identity, preserve culture, and inspire communities across the world.</h2>
+</b>
+</p>
+
+</section>
+
+
+<section class="section">
+
+<h2>Contact Me</h2>
+
+<p><b>Email: gxkyluckmria@gmail.com</b></p>
+
+</section>
+
+
+<footer>
+
+© 2026 Godfrey Emmanuel Mria | African Art
+
+</footer>
+
+</body>
+</html>
